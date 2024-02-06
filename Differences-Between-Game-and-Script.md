@@ -1,0 +1,22 @@
+I tried my best to follow the most up-to-date version of the script when implementing each line of dialog and sprite. Despite that, some things had to be implement differently, usually due to current limitation of available assets, but other reasons are not impossible.
+
+The following list is divided into days, and then into scenes, just like the regular script. It only contains scenes that were already implemented. If no differences were found between the implemented scene and it's script, an entry will be added to the list below saying so, to make sure every scene in the game is checked.
+
+## Day 1
+### Scene 1 - [d1s1]
+- Left the intro as is, but updated the names
+- Added the image `bmp-room-no-items` as a placeholder for Ron's office
+- Placed the Ron sprites on-screen alongside other characters (instead of at the bottom, near the speech bubble)
+- There is no "Ron Anxious". Replaced with "Ron Awkward"
+- `"She gets up and leaves the room, slamming the door behind her, muffling the sound of her sobs."`. Marley's sprite is being hidden right before this line
+- Moved Ron's sprite to the center after Marley leaves
+- `"My intercom buzzes to life."`. Ron's Neutral is shown right before this line
+- There is no "Ron Curious". Replaced with "Ron Confused"
+- There is no "Ron Shocked". Replaced with "Ron Blushing"
+- Omitted the Box Packing mini-game for now
+- No SFX for now
+
+### Scene 2 - [d1s2]
+- There is no "Ron Anxious". Replaced with "Ron Awkward"
+- No SFX for now
+- `"Ron! Hiya buddy! It’s great to see you again!"`. Danny's sprite appear on the left after Ron's sprite moves to the center
