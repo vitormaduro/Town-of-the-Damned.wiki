@@ -15,8 +15,10 @@ The following list is divided into days, and then into scenes, just like the reg
 - There is no "Ron Shocked". Replaced with "Ron Blushing"
 - Omitted the Box Packing mini-game for now
 - No SFX for now
+- Added a 2 seconds delay after the screen goes black before starting the next scene
 
 ### Scene 2 - [d1s2]
 - There is no "Ron Anxious". Replaced with "Ron Awkward"
 - No SFX for now
 - `"Ron! Hiya buddy! It’s great to see you again!"`. Danny's sprite appear on the left after Ron's sprite moves to the center
+- Added temporary assets for the City Map, as well as the buttons for the Library, the Museum, and Danny's House
