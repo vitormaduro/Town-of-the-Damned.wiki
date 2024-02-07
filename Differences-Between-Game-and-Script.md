@@ -29,4 +29,5 @@ The following list is divided into days, and then into scenes, just like the reg
 
 ### Scene 4 - [d1s3f]
 - The interactions to check the maps will end after reaching Map 4 and pressing the button to continue
+- There is not "Marley Curious". Replaced by "Marley Neutral"
 - `"Not a fan of the family?"`. Marley's sprite was already set to curious before this line. No need to set it again
