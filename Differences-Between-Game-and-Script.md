@@ -23,3 +23,10 @@ The following list is divided into days, and then into scenes, just like the reg
 - `"Ron! Hiya buddy! It’s great to see you again!"`. Danny's sprite appear on the left after Ron's sprite moves to the center
 - Added temporary assets for the City Map, as well as the buttons for the Library, the Museum, and Danny's House
 - When opening the map for the first time, two buttons will be available: Library, and Museum. After traveling to one location, it's associate button will be removed, making it impossible to re-visit a location. When both locations have been visited, the button to Danny's house becomes available
+
+### Scene 3 - [d1s3b]
+- Added temporary assets for the backgrounds and buttons used
+
+### Scene 4 - [d1s3f]
+- The interactions to check the maps will end after reaching Map 4 and pressing the button to continue
+- `"Not a fan of the family?"`. Marley's sprite was already set to curious before this line. No need to set it again
