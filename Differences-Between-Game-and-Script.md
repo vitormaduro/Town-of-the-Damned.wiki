@@ -3,31 +3,39 @@ I tried my best to follow the most up-to-date version of the script when impleme
 The following list is divided into days, and then into scenes, just like the regular script. It only contains scenes that were already implemented. If no differences were found between the implemented scene and it's script, an entry will be added to the list below saying so, to make sure every scene in the game is checked.
 
 ## Day 1
-### Scene 1 - [d1s1]
+### A Phone Call - [d1s1]
 - Left the intro as is, but updated the names
 - Added the image `bmp-room-no-items` as a placeholder for Ron's office
 - Placed the Ron sprites on-screen alongside other characters (instead of at the bottom, near the speech bubble)
-- There is no "Ron Anxious". Replaced with "Ron Awkward"
+- There is no "Ron Anxious"
 - `"She gets up and leaves the room, slamming the door behind her, muffling the sound of her sobs."`. Marley's sprite is being hidden right before this line
 - Moved Ron's sprite to the center after Marley leaves
 - `"My intercom buzzes to life."`. Ron's Neutral is shown right before this line
-- There is no "Ron Curious". Replaced with "Ron Confused"
-- There is no "Ron Shocked". Replaced with "Ron Blushing"
+- There is no "Ron Curious"
+- There is no "Ron Shocked"
 - Omitted the Box Packing mini-game for now
 - No SFX for now
 - Added a 2 seconds delay after the screen goes black before starting the next scene
 
-### Scene 2 - [d1s2]
-- There is no "Ron Anxious". Replaced with "Ron Awkward"
+### Welcome to Kingston - [d1s2]
+- There is no "Ron Anxious"
 - No SFX for now
 - `"Ron! Hiya buddy! It’s great to see you again!"`. Danny's sprite appear on the left after Ron's sprite moves to the center
 - Added temporary assets for the City Map, as well as the buttons for the Library, the Museum, and Danny's House
 - When opening the map for the first time, two buttons will be available: Library, and Museum. After traveling to one location, it's associate button will be removed, making it impossible to re-visit a location. When both locations have been visited, the button to Danny's house becomes available
 
-### Scene 3 - [d1s3b]
+### Books! - [d1s3b]
 - Added temporary assets for the backgrounds and buttons used
 
-### Scene 4 - [d1s3f]
+### Checking out Danny's job - [d1s3f]
 - The interactions to check the maps will end after reaching Map 4 and pressing the button to continue
-- There is not "Marley Curious". Replaced by "Marley Neutral"
+- There is not "Marley Curious"
 - `"Not a fan of the family?"`. Marley's sprite was already set to curious before this line. No need to set it again
+
+### The First Clues - [d1s3h]
+- Added temporary assets for every interaction in this scene
+- Some lines of dialog are too long and go past the end of the dialog box
+
+### The Wolf - [d1s4]
+- The Allies functionality is not implemented, so the wolf will not become Marley's ally depending on the player's choice
+- Some lines of dialog are too long and go past the end of the dialog box
