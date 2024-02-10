@@ -39,3 +39,14 @@ The following list is divided into days, and then into scenes, just like the reg
 ### The Wolf - [d1s4]
 - The Allies functionality is not implemented, so the wolf will not become Marley's ally depending on the player's choice
 - Some lines of dialog are too long and go past the end of the dialog box
+
+### - [d1s5]
+- Mini-games are not available yet (not even with temporary assets)
+
+### Mayor Emily Sawyer - [d1s6a]
+- Some sprites are not available
+- Some dialogs are too long to fit into the text box
+- Mini-games are not available yet (not even with temporary assets)
+
+### Mayor Emily Sawyer 2 - [d1s6ab]
+- The scene begins with 4 characters on-screen, but RenPy only has 3 spaces
