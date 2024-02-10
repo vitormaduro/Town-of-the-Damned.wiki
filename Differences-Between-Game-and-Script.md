@@ -48,5 +48,9 @@ The following list is divided into days, and then into scenes, just like the reg
 - Some dialogs are too long to fit into the text box
 - Mini-games are not available yet (not even with temporary assets)
 
-### Mayor Emily Sawyer 2 - [d1s6ab]
+### Mayor Emily Sawyer 2 - [d1s6b]
 - The scene begins with 4 characters on-screen, but RenPy only has 3 spaces
+
+### Terry Maddux - [d1s6c]
+- Some sprites are not available
+- The positioning of sprites may need some revisions
