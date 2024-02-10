@@ -40,7 +40,7 @@ The following list is divided into days, and then into scenes, just like the reg
 - The Allies functionality is not implemented, so the wolf will not become Marley's ally depending on the player's choice
 - Some lines of dialog are too long and go past the end of the dialog box
 
-### - [d1s5]
+### The Charms - [d1s5]
 - Mini-games are not available yet (not even with temporary assets)
 
 ### Mayor Emily Sawyer - [d1s6a]
