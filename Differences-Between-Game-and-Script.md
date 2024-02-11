@@ -58,6 +58,9 @@ The following list is divided into days, and then into scenes, just like the reg
 ### Terry Maddux 2 - [d1s6d]
 - The scene begins with 4 characters on-screen, but RenPy only has 3 spaces
 
+### Marley has got an excellent idea - [d1s8]
+- No differences
+
 ### First look at the graveyard - [d1s9]
 - After the CG is shown, the sprites are not redefined, so the dialog occurs without characters on-screen
 
