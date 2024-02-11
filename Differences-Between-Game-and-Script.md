@@ -57,3 +57,9 @@ The following list is divided into days, and then into scenes, just like the reg
 
 ### Terry Maddux 2 - [d1s6d]
 - The scene begins with 4 characters on-screen, but RenPy only has 3 spaces
+
+### Patrolling with Terry - [d1s12]
+- The scene begins with 4 characters on-screen, but RenPy only has 3 spaces
+- Some sprites are not available
+- Some lines of dialog are too big to fit into the text box
+- Danny is never removed from the scene, so for now he's just tagging along in silence
