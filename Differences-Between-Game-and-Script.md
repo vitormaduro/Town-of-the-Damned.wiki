@@ -58,6 +58,14 @@ The following list is divided into days, and then into scenes, just like the reg
 ### Terry Maddux 2 - [d1s6d]
 - The scene begins with 4 characters on-screen, but RenPy only has 3 spaces
 
+### First look at the graveyard - [d1s9]
+- After the CG is shown, the sprites are not redefined, so the dialog occurs without characters on-screen
+
+### Let's talk about Danny - [d1s10]
+- Some sprites are not available
+- Some lines of dialog are almost too big to fit into the text box. Splitting them may result in a nicer UI
+- The map to select a destination is just a menu for now
+
 ### Patrolling with Terry - [d1s12]
 - The scene begins with 4 characters on-screen, but RenPy only has 3 spaces
 - Some sprites are not available
