@@ -58,6 +58,10 @@ The following list is divided into days, and then into scenes, just like the reg
 ### ❌ Terry Maddux 2 - [d1s6d]
 - The scene begins with 4 characters on-screen, but RenPy only has 3 spaces
 
+### ❌ Discussing the evidence - [d1s7]
+- Some lines of dialog are too long to fit into the text box
+- Some sprites are not available
+
 ### ✔ Marley has got an excellent idea - [d1s8]
 - No differences
 
