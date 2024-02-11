@@ -73,6 +73,10 @@ The following list is divided into days, and then into scenes, just like the reg
 - Some lines of dialog are almost too big to fit into the text box. Splitting them may result in a nicer UI
 - The map to select a destination is just a menu for now
 
+### ❌ First proper interview of Seb - [d1s11a]
+- Some lines of dialog are too big to fit into the text box
+- Some sprites are not available
+
 ### ❌ Patrolling with Terry - [d1s12]
 - The scene begins with 4 characters on-screen, but RenPy only has 3 spaces
 - Some sprites are not available
